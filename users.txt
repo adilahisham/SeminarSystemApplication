@@ -1,0 +1,18 @@
+Username: meera
+Password: meera
+Full Name: meera
+Email: meera@
+Role: STUDENT
+
+Username: dela
+Password: dela
+Full Name: dela
+Email: dela
+Role: EVALUATOR
+
+Username: lala
+Password: lala
+Full Name: lala
+Email: lala@
+Role: COORDINATOR
+

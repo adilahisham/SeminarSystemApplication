@@ -1,0 +1,28 @@
+=== EVALUATION REPORT ===
+Submission: title
+Presenter: meera
+Evaluator: dela
+Average Score: 7.50
+Comments: okay
+--------------------------------
+=== EVALUATION REPORT ===
+Submission: smart grid
+Presenter: lisa
+Evaluator: jen
+Average Score: 7.50
+Comments: okay
+--------------------------------
+=== EVALUATION REPORT ===
+Submission: title
+Presenter: meera
+Evaluator: dela
+Average Score: 1.50
+Comments: okay
+--------------------------------
+=== EVALUATION REPORT ===
+Submission: vds
+Presenter: meera
+Evaluator: dela
+Average Score: 6.75
+Comments: ok
+--------------------------------
